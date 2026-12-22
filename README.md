@@ -10,15 +10,17 @@ Next.js (pages and API routes) with PostgreSQL.
 
 ## Run locally
 1. Install Node.js 20 or newer.
-2. Copy `.env.example` to `.env.local` and fill in the three values.
-3. `npm install`
-4. `npm run dev` (creates tables and seed data, then starts on http://localhost:3000)
+2. Open the project folder: cd prowider
+3. Copy `.env.example` to `.env.local` and fill in the three values.
+4. `npm install`
+5. `npm run dev` (creates tables and seed data, then starts on http://localhost:3000)
 
 ## Deploy (Vercel + Neon)
 1. Create a PostgreSQL project on Neon and copy its connection string.
-2. Import this repository into Vercel.
-3. Add `DATABASE_URL`, `ADMIN_PASSWORD` and `WEBHOOK_SECRET` as environment variables.
-4. Deploy. The build step runs `scripts/setup-db.js`, which is safe to run repeatedly.
+2. Set Root Directory to prowider.
+3. Import this repository into Vercel.
+4. Add `DATABASE_URL`, `ADMIN_PASSWORD` and `WEBHOOK_SECRET` as environment variables.
+5. Deploy. The build step runs `scripts/setup-db.js`, which is safe to run repeatedly.
 
 `vercel.json` runs the functions in Singapore (`sin1`). Change it if your database is elsewhere.
 
